@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://picodoctorgirder.github.io/cyberpunk-2077-mod-manager-install-mods-add-m/sitemap.xml
